@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>memory Match</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="left">
+    <div class="content">
+        <h1>Memory Match</h1>
+        <h3>The Amazing Digital Circus Edition</h3>
+
+        <div class="display">
+            <h3>Pairs:</h3>
+            <h3 id="score">0/8</h3>
+        </div>
+        <div class="display">
+            <h3 id="timeLabel">Time Left:</h3>
+            <h3 id="time">60 seconds</h3>
+        </div>
+        <div class="display" id="countdown">
+            <h3>Game will reset in </h3>
+            <h3 id="countdownNum">5</h3>
+            <h3 id="sec"> seconds</h3>
+        </div>
+        <div id="disclaimer">
+            <p>The Amazing Digital Circus is the intellectual property of Glitch Productions.</p>
+            <p>The art on the cards is done by Gooseworx, the creator of the show.</p>
+        </div>
+    </div>
+</div>
+<div class="board">
+    <div class="row">
+        <div data-column="1" class="card" id="0" onclick="pick(0)">
+            <div class="front"></div>
+            <div class="back" id="b0"></div>
+        </div>
+        <div data-column="2" class="card" id="1" onclick="pick(1)">
+            <div class="front"></div>
+            <div class="back" id="b1"></div>
+        </div>
+        <div data-column="3" class="card" id="2" onclick="pick(2)">
+            <div class="front"></div>
+            <div class="back" id="b2"></div>
+        </div>
+        <div data-column="4" class="card" id="3" onclick="pick(3)">
+            <div class="front"></div>
+            <div class="back" id="b3"></div>
+        </div>
+    </div>
+    <div class="row">
+        <div data-column="1" class="card" id="4" onclick="pick(4)">
+            <div class="front"></div>
+            <div class="back" id="b4"></div>
+        </div>
+        <div data-column="2" class="card" id="5" onclick="pick(5)">
+            <div class="front"></div>
+            <div class="back" id="b5"></div>
+        </div>
+        <div data-column="3" class="card" id="6" onclick="pick(6)">
+            <div class="front"></div>
+            <div class="back" id="b6"></div>
+        </div>
+        <div data-column="4" class="card" id="7" onclick="pick(7)">
+            <div class="front"></div>
+            <div class="back" id="b7"></div>
+        </div>
+    </div>
+    <div class="row">
+        <div data-column="1" class="card" id="8" onclick="pick(8)">
+            <div class="front"></div>
+            <div class="back" id="b8"></div>
+        </div>
+        <div data-column="2" class="card" id="9" onclick="pick(9)">
+            <div class="front"></div>
+            <div class="back" id="b9"></div>
+        </div>
+        <div data-column="3" class="card" id="10" onclick="pick(10)">
+            <div class="front"></div>
+            <div class="back" id="b10"></div>
+        </div>
+        <div data-column="4" class="card" id="11" onclick="pick(11)">
+            <div class="front"></div>
+            <div class="back" id="b11"></div>
+        </div>
+    </div>
+    <div class="row">
+        <div data-column="1" class="card" id="12" onclick="pick(12)">
+            <div class="front"></div>
+            <div class="back" id="b12"></div>
+        </div>
+        <div data-column="2" class="card" id="13" onclick="pick(13)">
+            <div class="front"></div>
+            <div class="back" id="b13"></div>
+        </div>
+        <div data-column="3" class="card" id="14" onclick="pick(14)">
+            <div class="front"></div>
+            <div class="back" id="b14"></div>
+        </div>
+        <div data-column="4" class="card" id="15" onclick="pick(15)">
+            <div class="front"></div>
+            <div class="back" id="b15"></div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
